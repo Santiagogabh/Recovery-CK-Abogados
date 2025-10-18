@@ -1,0 +1,69 @@
+{
+  "name": "Lead",
+  "type": "object",
+  "properties": {
+    "nombre": {
+      "type": "string",
+      "description": "Nombre del prospecto"
+    },
+    "email": {
+      "type": "string",
+      "format": "email",
+      "description": "Email del prospecto"
+    },
+    "telefono": {
+      "type": "string",
+      "description": "Teléfono del prospecto"
+    },
+    "empresa": {
+      "type": "string",
+      "description": "Empresa del prospecto"
+    },
+    "tipo_servicio": {
+      "type": "string",
+      "enum": [
+        "recuperacion_cartera",
+        "consulta_legal",
+        "asesoria_cobranza",
+        "otro"
+      ],
+      "description": "Tipo de servicio requerido"
+    },
+    "monto_aproximado": {
+      "type": "string",
+      "enum": [
+        "menos_50m",
+        "50m_200m",
+        "200m_500m",
+        "mas_500m"
+      ],
+      "description": "Monto aproximado de cartera"
+    },
+    "mensaje": {
+      "type": "string",
+      "description": "Mensaje o consulta específica"
+    },
+    "fuente": {
+      "type": "string",
+      "enum": [
+        "hero_cta",
+        "lead_magnet",
+        "blog",
+        "testimonios",
+        "proceso",
+        "footer"
+      ],
+      "description": "Sección desde donde se generó el lead"
+    },
+    "descargo_guia": {
+      "type": "boolean",
+      "default": false,
+      "description": "Si descargó la guía gratuita"
+    }
+  },
+  "required": [
+    "nombre",
+    "email",
+    "telefono"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "name": "BlogPost",
+  "type": "object",
+  "properties": {
+    "titulo": {
+      "type": "string",
+      "description": "Título del artículo"
+    },
+    "slug": {
+      "type": "string",
+      "description": "URL slug del artículo"
+    },
+    "resumen": {
+      "type": "string",
+      "description": "Resumen corto del artículo"
+    },
+    "contenido": {
+      "type": "string",
+      "description": "Contenido completo del artículo"
+    },
+    "categoria": {
+      "type": "string",
+      "enum": [
+        "recuperacion_cartera",
+        "legal",
+        "consejos_empresariales",
+        "casos_exito"
+      ],
+      "description": "Categoría del artículo"
+    },
+    "autor": {
+      "type": "string",
+      "description": "Nombre del autor"
+    },
+    "imagen_url": {
+      "type": "string",
+      "description": "URL de la imagen destacada"
+    },
+    "publicado": {
+      "type": "boolean",
+      "default": false,
+      "description": "Si el artículo está publicado"
+    },
+    "palabras_clave": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Palabras clave para SEO"
+    }
+  },
+  "required": [
+    "titulo",
+    "slug",
+    "contenido",
+    "categoria"
+  ]
+}
